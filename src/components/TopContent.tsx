@@ -7,7 +7,7 @@ const TopContent: React.FC = () => {
       <div className="mb-7 flex items-center justify-between">
         <div>
           <h3 className="text-xl font-semibold text-black dark:text-white">
-            Top Content
+            Contenido principal
           </h3>
         </div>
 

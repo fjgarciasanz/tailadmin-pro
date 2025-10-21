@@ -10,7 +10,7 @@ const countryData: Country[] = [
   {
     flag: "/images/country/country-01.svg",
     percentage: 35,
-    name: "United States",
+    name: "Estados Unidos",
   },
   {
     flag: "/images/country/country-02.svg",
@@ -20,12 +20,12 @@ const countryData: Country[] = [
   {
     flag: "/images/country/country-03.svg",
     percentage: 18,
-    name: "France",
+    name: "Francia",
   },
   {
     flag: "/images/country/country-04.svg",
     percentage: 14,
-    name: "Italy",
+    name: "Italia",
   },
   {
     flag: "/images/country/country-05.svg",
@@ -60,7 +60,7 @@ const MapTwo: React.FC = () => {
       onRegionTooltipShow: function (tooltip: any, code: string) {
         if (code === "EG") {
           tooltip.selector.innerHTML =
-            tooltip.text() + " <b>(Hello Russia)</b>";
+            tooltip.text() + " <b>(hola rusia)</b>";
         }
       },
     });
@@ -76,7 +76,7 @@ const MapTwo: React.FC = () => {
         <div className="mb-7.5 justify-between sm:flex">
           <div className="mb-2">
             <h3 className="text-xl font-semibold text-black dark:text-white">
-              Sessions by country
+              Sesiones por pais
             </h3>
           </div>
           <div className="mb-2">
@@ -87,10 +87,10 @@ const MapTwo: React.FC = () => {
                 className="relative z-20 inline-flex appearance-none rounded border border-stroke bg-transparent py-1 pl-3 pr-8 text-sm outline-none dark:border-strokedark"
               >
                 <option value="" className="dark:bg-boxdark">
-                  Last 7 days
+                  Ultimos 7 días
                 </option>
                 <option value="" className="dark:bg-boxdark">
-                  Last 15 days
+                  Ultimos 15 días
                 </option>
               </select>
               <span className="absolute right-3 top-1/2 z-10 -translate-y-1/2">

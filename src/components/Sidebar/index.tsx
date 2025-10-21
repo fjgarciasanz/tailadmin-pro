@@ -203,10 +203,7 @@ const Sidebar = ({ sidebarOpen, setSidebarOpen }: SidebarProps) => {
                                 "text-white"
                               } `}
                             >
-                              Analytics
-                              <span className="absolute right-4 block rounded bg-primary px-2 py-1 text-xs font-medium text-white">
-                                Pro
-                              </span>
+                              Midashboard
                             </Link>
                           </li>
                           <li>

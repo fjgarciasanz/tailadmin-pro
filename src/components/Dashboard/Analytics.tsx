@@ -2,6 +2,7 @@
 import React, { useEffect } from "react";
 import flatpickr from "flatpickr";
 import "flatpickr/dist/flatpickr.min.css";
+import ChartPersonalizado from "../Charts/ChartPersonalizado";
 import ChartFour from "../Charts/ChartFour";
 import DataStats from "../DataStats/DataStats";
 import ChartThree from "../Charts/ChartThree";
@@ -123,6 +124,7 @@ const Analytics: React.FC = () => {
             </span>
           </div>
         </div>
+        <ChartPersonalizado />
         <ChartFour />
         <DataStats />
         <MapTwo />

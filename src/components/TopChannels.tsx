@@ -7,7 +7,7 @@ const TopChannels: React.FC = () => {
       <div className="mb-7 flex items-center justify-between">
         <div>
           <h3 className="text-xl font-semibold text-black dark:text-white">
-            Top Channels
+            Canales principales
           </h3>
         </div>
         <div>
@@ -21,10 +21,10 @@ const TopChannels: React.FC = () => {
             <p className="text-sm">URL</p>
           </div>
           <div className="col-span-2">
-            <p className="text-center text-sm">Views</p>
+            <p className="text-center text-sm">Vistas</p>
           </div>
           <div className="col-span-2">
-            <p className="text-right text-sm">Uniques</p>
+            <p className="text-right text-sm">Únicos</p>
           </div>
         </div>
 
